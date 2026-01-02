@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">SqlliteDatabase</string>
+    <string name="phone">Phone</string>
+    <string name="name">Name</string>
+</resources>
